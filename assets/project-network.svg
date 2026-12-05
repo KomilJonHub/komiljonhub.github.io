@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-labelledby="title desc">
+<title id="title">Packet capture comparison</title>
+<desc id="desc">Technical diagram based on two lab captures. Four echo requests received four replies before an inbound firewall rule and zero after the change.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0v24" fill="none" stroke="#477984" opacity=".35"/></pattern>
+  <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)"><path d="M0 0v7" stroke="#75bbc4" opacity=".4"/></pattern>
+</defs>
+<rect width="640" height="340" fill="#103c49"/><rect width="640" height="340" fill="url(#grid)"/>
+<path d="M0 42h120l14-14h169M451 317l22-22h167" fill="none" stroke="#51868e" stroke-width="1.2"/>
+<g fill="none" stroke="#7aa2a1" opacity=".84"><path d="M18 24h13m-6.5-6.5v13m584 286h13m-6.5-6.5v13"/></g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="43" y="77" font-size="39" fill="#eef4e7" font-weight="700" letter-spacing="-1.2">ICMP echo</text>
+  <text x="45" y="101" font-size="16" fill="#ade2dc">Kali to Windows · inbound rule test</text>
+  <g transform="translate(45 126)">
+    <rect width="544" height="70" rx="5" fill="#154857" stroke="#50818b"/>
+    <rect x="0" width="9" height="70" rx="3" fill="#87d8ba"/>
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#edf6ee">Before</text><text x="24" y="51" font-size="14" fill="#b5d7da">Rule off</text>
+    <g stroke="#87d8ba" fill="none" stroke-width="2">
+      <path d="M126 35h213" stroke-dasharray="4 5" opacity=".75"/>
+      <g fill="#143b45"><circle cx="153" cy="35" r="11"/><circle cx="206" cy="35" r="11"/><circle cx="259" cy="35" r="11"/><circle cx="312" cy="35" r="11"/></g>
+      <path d="m148 35 4 4 7-8m42 4 4 4 7-8m42 4 4 4 7-8m42 4 4 4 7-8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path d="M369 12v46" stroke="#57818a"/>
+    <text x="393" y="46" fill="#a9edce" font-size="28" font-weight="700">4 replies</text>
+  </g>
+  <g transform="translate(45 205)">
+    <rect width="544" height="70" rx="5" fill="#123f4b" stroke="#50818b"/>
+    <rect width="9" height="70" rx="3" fill="#f1c572"/>
+    <text x="24" y="30" font-size="20" font-weight="700" fill="#edf6ee">After</text><text x="24" y="51" font-size="14" fill="#b5d7da">Rule on</text>
+    <g stroke="#dbb477" fill="none" stroke-width="2">
+      <path d="M126 35h213" stroke-dasharray="3 6" opacity=".65"/>
+      <g fill="#123b46"><circle cx="153" cy="35" r="11"/><circle cx="206" cy="35" r="11"/><circle cx="259" cy="35" r="11"/><circle cx="312" cy="35" r="11"/></g>
+      <path d="m149 31 8 8m0-8-8 8m53-8 8 8m0-8-8 8m53-8 8 8m0-8-8 8m53-8 8 8m0-8-8 8" stroke-linecap="round"/>
+    </g>
+    <path d="M369 12v46" stroke="#57818a"/>
+    <text x="393" y="46" fill="#f0c777" font-size="28" font-weight="700">0 replies</text>
+  </g>
+</g>
+<path d="M45 294h175m7 0h28m7 0h9" stroke="#66a8aa" stroke-width="2"/>
+<path d="M610 259h30v81h-60v-19z" fill="url(#hatch)"/>
+</svg>

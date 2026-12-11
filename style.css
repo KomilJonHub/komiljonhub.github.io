@@ -63,7 +63,7 @@ h1 .period,h2>span{color:#27835b}
 .cross-a{top:0;left:0}.cross-b{bottom:-9px;right:-7px}
 .portrait-card{padding:8px 8px 0;background:#193b2f;border:1px solid #0d3022;border-radius:4px;box-shadow:0 10px 24px #102d2214}
 .photo-wrap{position:relative;overflow:hidden;background:#dce0d6;aspect-ratio:3/2}
-.photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:none}
+.photo-wrap img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;filter:none;transform:scale(1.45);transform-origin:55% 14%}
 .corner{position:absolute;width:17px;height:17px;border-color:rgba(255,255,241,.88);border-style:solid;border-width:0;pointer-events:none}
 .c-tl{left:13px;top:13px;border-left-width:1px;border-top-width:1px}.c-tr{right:13px;top:13px;border-right-width:1px;border-top-width:1px}.c-bl{bottom:13px;left:13px;border-left-width:1px;border-bottom-width:1px}.c-br{bottom:13px;right:13px;border-right-width:1px;border-bottom-width:1px}
 .photo-bar,.photo-bar>span{display:flex;align-items:center}

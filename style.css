@@ -248,3 +248,13 @@ dialog h2{font-size:clamp(1.9rem,4vw,2.7rem);letter-spacing:-.055em;line-height:
 .workplace-overview strong{font-size:1.15rem}.workplace-blurb{font-size:.96rem}
 .workplace-detail{grid-template-columns:1fr;gap:.85rem;padding:.9rem}
 }
+
+.hero-layout.hero-layout-text{grid-template-columns:minmax(0,1fr)}
+.hero-layout-text .intro{display:block;width:100%;max-width:52rem;margin-inline:auto;text-align:center}
+.hero-layout-text .eyebrow,.hero-layout-text .actions,.hero-layout-text .hero-social{justify-content:center}
+.hero-layout-text .intro-copy{max-width:39rem;margin-inline:auto}
+.intro-meta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.25rem 1rem;margin-top:.55rem;color:var(--muted)}
+.intro-meta>span{display:inline-flex;align-items:center;gap:.45rem;font:.77rem var(--mono)}
+.intro-meta .photo-share{align-self:auto;min-height:36px;padding:.4rem .55rem;color:var(--forest);border-radius:4px}
+.intro-meta .photo-share:hover{background:#e8efe4;color:var(--forest)}
+.intro-meta .photo-share .icon{width:18px;height:18px}

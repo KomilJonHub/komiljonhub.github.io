@@ -1,32 +1,32 @@
 .ef {
   margin: .2rem 0 1.05rem;
   padding: clamp(14px, 3vw, 20px);
-  background: #eff4eb;
-  border: 1px solid #c6d4c6;
-  border-radius: 7px;
-  color: #233d32;
+  background: #edf6f3;
+  border: 1px solid #c8e1d8;
+  border-radius: 12px;
+  color: #153933;
 }
 .ef-title { font-size: 1.12rem; font-weight: 700; line-height: 1.25; letter-spacing: -.02em; }
 .ef-choices { display: flex; flex-wrap: wrap; gap: .3rem; margin: .65rem 0 .8rem; }
 .ef-choice {
   cursor: pointer;
   border: 1px solid #bfcdbf;
-  border-radius: 4px;
-  background: #fcfdf9;
+  border-radius: 7px;
+  background: #ffffff;
   color: #315141;
   font: 600 .875rem/1.2 var(--sans, sans-serif);
   min-height: 38px;
   padding: .4rem .75rem;
 }
-.ef-choice[aria-pressed="true"] { color: #fff; background: #224d3a; border-color: #224d3a; }
+.ef-choice[aria-pressed="true"] { color: #fff; background: #0b6554; border-color: #0b6554; }
 .ef-choice:focus-visible, .ef-source:focus-visible { outline: 3px solid #277651; outline-offset: 3px; }
-.ef-panel { border-top: 1px solid #cedbcd; padding-top: .75rem; }
-.ef-subhead { margin: 0; font-weight: 650; font-size: .94rem; }
-.ef-source { display: inline-block; font-size: .86rem; line-height: 1.5; font-weight: 650; margin-top: .45rem; color: #205838; text-decoration: underline; text-underline-offset: .18rem; }
-.ef-note { font-size: .94rem; color: #42594b; line-height: 1.45; margin: .55rem 0 0; }
+.ef-panel { border-top: 1px solid #d1e1db; padding-top: .75rem; }
+.ef-subhead { margin: 0; font-weight: 650; font-size: 1rem; }
+.ef-source { display: inline-block; font-size: .9rem; line-height: 1.5; font-weight: 650; margin-top: .45rem; color: #096453; text-decoration: underline; text-underline-offset: .18rem; }
+.ef-note { font-size: 1rem; color: #385650; line-height: 1.45; margin: .55rem 0 0; }
 .ef-chart { margin-top: .7rem; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 2px; text-align: center; }
-.ef-track { display: flex; flex-direction: column; align-items: center; justify-content: end; height: 76px; border-bottom: 1px solid #819585; }
-.ef-bar { width: min(55%, 23px); min-height: 2px; height: var(--ef-height); display: block; background: #307d56; border-radius: 2px 2px 0 0; }
+.ef-track { display: flex; flex-direction: column; align-items: center; justify-content: end; height: 76px; border-bottom: 1px solid #71988c; }
+.ef-bar { width: min(55%, 23px); min-height: 2px; height: var(--ef-height); display: block; background: #158167; border-radius: 2px 2px 0 0; }
 .ef-value { font: 600 .8rem/1.35 var(--mono, monospace); color: #2b523e; }
 .ef-time { display: inline-block; margin-top: .25rem; font: 400 .75rem/1.3 var(--mono, monospace); color: #395445; }
 .ef-table { border-collapse: collapse; margin-top: .3rem; width: 100%; text-align: left; font: 400 .86rem/1.35 var(--mono, monospace); }
@@ -42,7 +42,7 @@
 .ef-blocked .ef-packet { color: #81551c; border-color: #a48045; }
 .ef-findings { margin: 0; }
 .ef-findings dt { margin: 0 0 .12rem; font-size: .82rem; font-weight: 700; color: #46654e; }
-.ef-findings dd { margin: 0 0 .5rem; font-size: .95rem; line-height: 1.4; }
+.ef-findings dd { margin: 0 0 .5rem; font-size: 1rem; line-height: 1.4; }
 .ef-sr { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 @media (max-width: 420px) {
   .ef-time { font-size: .75rem; }
@@ -53,3 +53,5 @@
   .ef-packet { animation: ef-pulse .23s ease-out var(--ef-delay) backwards; }
   @keyframes ef-pulse { from { opacity: .45; transform: translateY(2px); } }
 }
+
+.ef-permissions { display: block; margin: .42rem 0; letter-spacing: .08em; color: var(--green); font: 600 1.36rem var(--mono); }

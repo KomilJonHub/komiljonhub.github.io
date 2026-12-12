@@ -5,7 +5,10 @@
   const paths = {
     splunk: repository + '04_SIEM_Log_Analysis/Lab07_Splunk_Statistical_Processing/screenshots/L1S1.png',
     network: repository + '04_SIEM_Log_Analysis/Lab02_Passive_Scanning_Wireshark/screenshots/',
-    grc: repository + '01_GRC_Compliance/Lab02_Botium_Toys_Risk_Assessment/Controls%20and%20compliance%20checklist.pdf'
+    grc: repository + '01_GRC_Compliance/Lab02_Botium_Toys_Risk_Assessment/Controls%20and%20compliance%20checklist.pdf',
+    permissions: repository + '02_Linux_Windows_Security/Lab04_File_Permissions/File%20permissions%20in%20Linux.pdf',
+    hardening: repository + '02_Linux_Windows_Security/Lab03_Performing_System_Hardening/screenshots/',
+    journal: repository + '05_Incident_Response_Forensics/Lab02_Incident_Handler_Journal/Incident%20handler%27s%20journal.pdf'
   };
 
   function node(tag, className, text) {
@@ -137,6 +140,49 @@
     });
   }
 
-  const figures = new Map([['splunk', splunk], ['network', network], ['grc', controls]]);
+  function permissions() {
+    const results = [
+      ['.project_x.txt', 'r--r-----', 'The owner and group can read the archive. Neither can change it, and other users have no access.'],
+      ['drafts/', 'drwx------', 'Only the owner can browse this directory. I verified the final permissions after removing group access.']
+    ];
+    return figure('Who has access?', ['Hidden archive', 'Drafts folder'], (index, panel) => {
+      const [name, mode, explanation] = results[index];
+      panel.append(node('p', 'ef-subhead', name), node('code', 'ef-permissions', mode),
+        node('p', 'ef-note', explanation), sourceLink('Open the permissions report', paths.permissions));
+      return name + ' ' + explanation;
+    });
+  }
+
+  function hardening() {
+    const checks = [
+      ['Checking a driver', 'Device Manager reported that the best driver was already installed. I left the driver in place.', '2.png'],
+      ['Restoring a local address', 'In the Linux VM, a changed hosts-file entry broke the connection. After I restored the entry, the same request successfully downloaded the page.', '5.png']
+    ];
+    return figure('How I checked each change', ['Windows', 'Linux'], (index, panel) => {
+      const [title, observation, image] = checks[index];
+      panel.append(node('p', 'ef-subhead', title), node('p', 'ef-note', observation),
+        sourceLink('View the lab screenshot', paths.hardening + image));
+      return observation;
+    });
+  }
+
+  function journal() {
+    const entries = [
+      ['Ransomware', 'A phishing email led to encrypted healthcare data. I documented the impact and recommended staff training and stronger endpoint protection.'],
+      ['Phishing', 'I checked a suspicious attachment with VirusTotal and recorded the malicious result and my recommendations for email filtering.'],
+      ['Escalation', 'A workstation showed unauthorized installations after a download. I documented a handoff to the next support level for containment planning.'],
+      ['Retail', 'A web application exposed customer orders. I recommended authorization checks on sensitive pages and monitoring for unusual access.']
+    ];
+    return figure('Course scenarios', entries.map(entry => entry[0]), (index, panel) => {
+      const description = entries[index][1];
+      panel.append(node('p', 'ef-note', description), sourceLink('Read the original journal', paths.journal));
+      return description;
+    });
+  }
+
+  const figures = new Map([
+    ['splunk', splunk], ['network', network], ['grc', controls],
+    ['permissions', permissions], ['hardening', hardening], ['journal', journal]
+  ]);
   window.createEvidenceFigure = projectId => figures.get(projectId)?.() ?? null;
 })();
